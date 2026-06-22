@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RoadTalk — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      color: #1a1a1a;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6e6e6; background: #121212; }
+      a { color: #6ea8fe; }
+      code { background: #2a2a2a; }
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.25rem; }
+    .updated { color: #777; font-size: 0.9rem; margin-top: 0; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; }
+    code { background: #f0f0f0; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+    li { margin: 0.35rem 0; }
+  </style>
+</head>
+<body>
+  <h1>RoadTalk — Privacy Policy</h1>
+  <p class="updated">Last updated: 2026-06-22</p>
+
+  <p>RoadTalk is a closed-group, push-to-talk voice app used privately among people who
+  share a channel code. This policy describes what the app does with your data.</p>
+
+  <h2>What the app accesses</h2>
+  <ul>
+    <li><strong>Microphone</strong> — captured only while you hold the push-to-talk button,
+    in order to transmit your voice to others on the same channel. Audio is sent live and is
+    <strong>not recorded or stored</strong> by the app.</li>
+    <li><strong>Location / Nearby devices (Bluetooth &amp; Wi-Fi)</strong> — used solely to
+    discover and connect to other group members' phones over a local Bluetooth/Wi-Fi link when
+    they are nearby. Your location is <strong>not collected, logged, or shared</strong>.</li>
+    <li><strong>Camera</strong> — used only when you choose to scan a channel QR code.</li>
+    <li><strong>Notifications</strong> — used for the persistent "session running" notification.</li>
+  </ul>
+
+  <h2>How voice is transmitted</h2>
+  <ul>
+    <li>Voice travels over two optional paths: the internet (an MQTT broker) and/or a direct
+    local Bluetooth/Wi-Fi link.</li>
+    <li>Every audio packet is <strong>end-to-end encrypted (AES-GCM)</strong> with a key derived
+    from your channel code and optional PIN. Anyone relaying the traffic — including the broker —
+    cannot decrypt it.</li>
+  </ul>
+
+  <h2>Data collection and sharing</h2>
+  <ul>
+    <li>RoadTalk has <strong>no user accounts</strong>, no analytics, and no advertising.</li>
+    <li>The app does <strong>not collect, store, or sell</strong> personal data.</li>
+    <li>The app's developer operates <strong>no server</strong>. If you use the default public
+    MQTT broker, encrypted packets pass through that third-party broker in transit only; you can
+    point the app at your own broker in Settings.</li>
+  </ul>
+
+  <h2>Children's privacy</h2>
+  <p>RoadTalk is not directed to children under 13 and does not knowingly collect any personal
+  information from them.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted at this URL with a revised
+  "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:henrik90@hotmail.dk">henrik90@hotmail.dk</a></p>
+</body>
+</html>
